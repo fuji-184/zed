@@ -250,6 +250,7 @@ rand.workspace = true
 reqwest_client = { workspace = true, features = ["test-support"] }
 unicode-segmentation.workspace = true
 util = { workspace = true, features = ["test-support"] }
+naga = "27.0.3"
 
 [target.'cfg(target_os = "windows")'.build-dependencies]
 embed-resource = "3.0"
