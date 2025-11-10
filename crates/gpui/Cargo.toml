@@ -250,6 +250,8 @@ rand.workspace = true
 reqwest_client = { workspace = true, features = ["test-support"] }
 unicode-segmentation.workspace = true
 util = { workspace = true, features = ["test-support"] }
+
+[build-dependencies]
 naga = "27.0.3"
 
 [target.'cfg(target_os = "windows")'.build-dependencies]
